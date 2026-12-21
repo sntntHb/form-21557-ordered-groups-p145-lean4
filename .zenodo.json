@@ -1,0 +1,16 @@
+{
+  "title": "Technical Report: Disproof of Problem 1.45 (arXiv:0906.2621)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, standard axioms only) formalization: Technical Report: Disproof of Problem 1.45 (arXiv:0906.2621)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

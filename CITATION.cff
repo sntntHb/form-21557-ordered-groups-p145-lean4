@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Technical Report: Disproof of Problem 1.45 (arXiv:0906.2621)"
+message: "If you use this Lean 4 formalization, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - mathematics
