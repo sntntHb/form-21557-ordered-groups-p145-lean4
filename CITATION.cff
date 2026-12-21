@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25473687"
 date-released: "2026-12-21"
 keywords:
   - lean4

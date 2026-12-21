@@ -1,4 +1,4 @@
-[![Verify Lean 4](https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4/actions/workflows/verify.yml)
+[![Verify Lean 4](https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/form-21557-ordered-groups-p145-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25473687.svg)](https://doi.org/10.5281/zenodo.25473687)
 
 # Disproof of Problem 1.45 from arXiv:0906.2621
 
@@ -42,3 +42,7 @@ Run:
 ```bash
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25473687`](https://doi.org/10.5281/zenodo.25473687)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25473686`](https://doi.org/10.5281/zenodo.25473686)
